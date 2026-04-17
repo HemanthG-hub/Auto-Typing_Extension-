@@ -1,0 +1,12 @@
+{
+  "language": "en",
+  "btn_delay": 3000,
+  "hotkey_delay": 100,
+  "char_delay": 20,
+  "random_jitter": 5,
+  "hotkey": "ctrl+shift+y",
+  "always_on_top": true,
+  "tab_to_space": true,
+  "shift_enter": false,
+  "anti_staircase": false
+}

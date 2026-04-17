@@ -1,0 +1,23 @@
+# Navigate to the extension folder
+cd "c:\Users\Hemanth G\OneDrive\Desktop\extension"
+
+# Activate virtual environment
+.venv\Scripts\Activate.ps1
+
+# Run the application
+python main.py
+
+
+
+
+# Navigate to folder
+cd "C:\Users\Hemanth G\OneDrive\Desktop\extension"
+
+# Activate virtual environment
+.\.venv\Scripts\Activate.ps1
+
+# Install dependencies (first time)
+pip install -r requirements.txt
+
+# Run the app
+python main.py

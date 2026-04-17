@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+
+# Editor files
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# OneDrive
+~$*
+
+# Python distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Configs with secrets
+config.json
